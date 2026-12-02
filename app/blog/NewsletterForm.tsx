@@ -2,19 +2,33 @@
 
 import { useState } from "react";
 import { ArrowRight } from "../components/icons";
+import { createLead } from "@/lib/idx";
 
 export default function NewsletterForm() {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState("");
 
-  const submit = (e: React.FormEvent) => {
+  /* Saved to IDX as a lead; the IDX proxy route also emails Andrew a copy. */
+  const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
       setStatus("Please enter a valid email address.");
       return;
     }
-    setStatus("You're on the list — watch for the next Liberty Brief.");
-    setEmail("");
+    setStatus("Signing you up…");
+    try {
+      const leadId = await createLead({
+        firstName: "Newsletter",
+        lastName: "Subscriber",
+        email: email.trim(),
+        comments: "Blog newsletter sign-up (Liberty Brief)",
+      });
+      if (!leadId) throw new Error("no lead");
+      setStatus("You're on the list — watch for the next Liberty Brief.");
+      setEmail("");
+    } catch {
+      setStatus("Something went wrong. Please try again, or call (310) 709-0581.");
+    }
   };
 
   return (
