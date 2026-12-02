@@ -120,13 +120,13 @@ export default function Footer() {
       <div className="container footer-bottom">
         <p>© 2026 Andrew Liberty Team. All rights reserved. · Site by EM Creative Studio</p>
         <div className="footer-legal">
-          <a href="#" className="footer-link">
+          <a href="/privacy-policy" className="footer-link">
             Privacy Policy
           </a>
-          <a href="#" className="footer-link">
+          <a href="/terms-of-use" className="footer-link">
             Terms of Use
           </a>
-          <a href="#" className="footer-link">
+          <a href="/accessibility" className="footer-link">
             Accessibility
           </a>
         </div>

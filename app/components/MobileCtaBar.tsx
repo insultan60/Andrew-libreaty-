@@ -27,10 +27,10 @@ export default function MobileCtaBar() {
 
   return (
     <div className="mobile-cta-bar" id="mobile-cta-bar" ref={barRef}>
-      <a href="#sold" className="btn btn-primary">
+      <a href="/home-search" className="btn btn-primary">
         Browse Homes
       </a>
-      <a href="#valuation" className="btn btn-secondary">
+      <a href="/home-valuation" className="btn btn-secondary">
         Get Home Value
       </a>
     </div>

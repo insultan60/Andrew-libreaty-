@@ -1,0 +1,182 @@
+/* ═══════════════════════════════════════════════════════════
+   10 · RESULTS PAGE  (/idx/results/listings) — simple version
+   Keeps IDX's own map + listings layout. Only restyles the
+   filter row: compact pills, teal Apply, outline Save Search.
+   Paste below section 9 (delete any earlier section 10 first).
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── Filter buttons ─────────────────────────────────────── */
+#IDX-refinementSearchForm {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+#IDX-refinementSearchForm > *,
+#IDX-refinementSearchForm .idx-dropdown {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+}
+/* One shared size for every button in the row */
+#IDX-refinementSearchForm .IDX-btn {
+  box-sizing: border-box !important;
+  height: 44px !important;
+  min-height: 0 !important;
+  max-height: 44px !important;
+  line-height: 1 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  white-space: nowrap !important;
+  font-family: 'Inter', -apple-system, sans-serif !important;
+}
+
+/* Any Price / Any Beds / Any Baths / More Filters */
+#IDX-refinementSearchForm .idx-dropdown > .IDX-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 11px 20px !important;
+  background: #fffdf8 !important;
+  border: 1.5px solid rgba(23,20,15,0.14) !important;
+  border-radius: 100px !important;
+  box-shadow: none !important;
+  color: #17140f !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+#IDX-refinementSearchForm .idx-dropdown > .IDX-btn:hover,
+#IDX-refinementSearchForm .idx-dropdown > .IDX-btn[aria-expanded="true"] {
+  border-color: #084446 !important;
+}
+#IDX-refinementSearchForm .idx-dropdown > .IDX-btn span,
+#IDX-refinementSearchForm .idx-dropdown > .IDX-btn .fa {
+  color: #17140f !important;
+}
+
+/* Apply Filters — solid teal pill */
+#IDX-refineSubmit {
+  width: auto !important;
+  height: auto !important;
+  padding: 11px 24px !important;
+  background: #084446 !important;
+  border: 1.5px solid #084446 !important;
+  border-radius: 100px !important;
+  color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+#IDX-refineSubmit:hover { background: #0c5a5c !important; }
+#IDX-refineSubmit span { color: #ffffff !important; }
+
+/* Save Search — outline pill */
+#IDX-saveSearch,
+.IDX-saveSearch,
+#IDX-saveSearchWrapper .IDX-btn,
+#idx-results-refinement .IDX-btn-link {
+  width: auto !important;
+  height: auto !important;
+  padding: 11px 22px !important;
+  background: transparent !important;
+  border: 1.5px solid #084446 !important;
+  border-radius: 100px !important;
+  color: #084446 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+/* New Search / Modify Search */
+.IDX-newSearch,
+.IDX-modifySearch {
+  border-radius: 100px !important;
+  border: 1.5px solid rgba(23,20,15,0.14) !important;
+  color: #17140f !important;
+  background: #fffdf8 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  font-size: 14px !important;
+  padding: 9px 20px !important;
+}
+
+/* Dropdown panel */
+.idx-dropdown__menu {
+  background: #fffdf8 !important;
+  border: 1.5px solid rgba(23,20,15,0.14) !important;
+  border-radius: 14px !important;
+  padding: 14px !important;
+  box-shadow: 0 16px 40px rgba(23,20,15,0.16) !important;
+  margin-top: 6px !important;
+}
+.idx-dropdown__menu input[type="text"] {
+  border: 1.5px solid rgba(23,20,15,0.14) !important;
+  border-radius: 10px !important;
+  padding: 9px 12px !important;
+}
+
+/* "Showing 500 listings" bar — quieter */
+.IDX-results__alert {
+  background: transparent !important;
+  border: 0 !important;
+  color: #6a655c !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+
+/* ─── Tablet & phone ─────────────────────────────────────── */
+@media (max-width: 768px) {
+  #IDX-refinementSearchForm .idx-dropdown > .IDX-btn,
+  #IDX-refineSubmit { padding: 9px 14px !important; font-size: 13px !important; }
+}
+
+/* ─── Listings: 2 cards per row (map stays on the left) ──── */
+#idx-results-content {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 20px !important;
+}
+#idx-results-content > #IDX-map {
+  flex: 1 1 45% !important;
+  width: 45% !important;
+  min-width: 0 !important;
+}
+#idx-results-content > .idx-results__listings {
+  flex: 1 1 55% !important;
+  width: 55% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
+.idx-results__category {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+}
+.idx-results__category > .idx-results__listing,
+.idx-results__category .idx-listing-card {
+  width: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+.idx-listing-card { border-radius: 14px !important; overflow: hidden !important; }
+
+/* Back to one card per row when the screen is narrow */
+@media (max-width: 1100px) {
+  .idx-results__category { grid-template-columns: minmax(0, 1fr) !important; }
+}
+@media (max-width: 768px) {
+  #idx-results-content { flex-direction: column !important; }
+  #idx-results-content > #IDX-map,
+  #idx-results-content > .idx-results__listings { width: 100% !important; flex: 0 0 auto !important; }
+}

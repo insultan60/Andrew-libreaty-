@@ -70,7 +70,7 @@ export default function ContactForm() {
           I agree to be contacted by Andrew Liberty via call, email, and text for real estate services.
           To opt out, you can reply &lsquo;stop&rsquo; at any time or reply &lsquo;help&rsquo; for assistance.
           You can also click the unsubscribe link in the emails. Message and data rates may apply.{" "}
-          <a href="#">Privacy Policy</a>.
+          <a href="/privacy-policy">Privacy Policy</a>.
         </label>
       </div>
 
