@@ -56,6 +56,8 @@ export const TITLES = {
   buyCondoLA: "Buying a Condo in Los Angeles",
   topAgentsStudioCity: "Top Real Estate Agents in Studio City",
   propertyStudioCity: "Property for Sale in Studio City, CA",
+  sellStudioCity: "How to Sell Your House in Studio City",
+  aduStudioCity: "ADU Studio City: Rules, Costs and Resale Value",
 } as const;
 
 export function slugify(s: string): string {
@@ -104,6 +106,40 @@ const FEATURED_RAW: RawPost = {
  * and both came back on their own when the second article landed here.
  */
 const POSTS_RAW: RawPost[] = [
+  {
+    category: "Selling Strategy",
+    title: TITLES.sellStudioCity,
+    h1: "How to Sell Your House in Studio City",
+    excerpt:
+      "What Studio City homes sell for, how long it takes, a sample net sheet, and the hillside, fire-zone and permit issues to sort out before you list.",
+    metaTitle: "How to Sell Your House in Studio City: 2026 Guide",
+    metaDescription:
+      "How to sell a house in Studio City: what homes sell for, how long it takes, costs, hillside and ADU issues, and a sample net sheet from a local agent.",
+    date: "Dec 4, 2026",
+    read: "9 min read",
+    img: "/images/blog/how-to-sell-your-house-in-studio-city.webp",
+    imgWidth: 1600,
+    imgHeight: 1068,
+    tags: ["Selling Strategy", "Studio City", "Net Sheet", "Hillside"],
+  },
+  {
+    category: "Investment",
+    /* slugify() gives /blog/adu-studio-city-rules-costs-resale-value, the URL
+       supplied with the article; the full headline is `h1`. */
+    title: TITLES.aduStudioCity,
+    h1: "ADUs in Studio City: Rules, Costs and Resale Value",
+    excerpt:
+      "Studio City ADU rules, the River Overlay and hillside limits, realistic build costs, what an ADU does to resale value and property tax, and what to check when buying or selling one.",
+    metaTitle: "ADUs in Studio City: Rules, Costs and Resale Value (2026)",
+    metaDescription:
+      "ADU rules in Studio City: size limits, the River Overlay, hillside fire-zone limits, costs, resale value and property tax, from a Studio City agent.",
+    date: "Dec 4, 2026",
+    read: "9 min read",
+    img: "/images/blog/adu-studio-city-rules-costs-resale-value.webp",
+    imgWidth: 800,
+    imgHeight: 533,
+    tags: ["Investment", "ADU", "Studio City", "Property Value", "Hillside"],
+  },
   {
     category: "Neighborhoods",
     /* slugify() gives /blog/property-for-sale-in-studio-city-ca; the full
