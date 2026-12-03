@@ -1434,3 +1434,16 @@ ul, ol { list-style: none; }
 @media (max-width: 1100px) { .move-grid--4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .move-grid--4 { grid-template-columns: 1fr; } }
 .section-sold .hood-all { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+/* ---------- Phone fixes (Dec 2026) ----------
+   The hero's left-to-right fade is tuned for wide screens, where the copy
+   sits on the dark left third. On a phone the copy spans the full width of a
+   busy street video, so the whole frame gets an even, darker wash.
+   The Meet Andrew backdrop's -24px right offset pushed the page 4px wider
+   than the screen. */
+@media (max-width: 680px) {
+  .hero-video-overlay {
+    background: linear-gradient(180deg, rgba(16, 26, 22, 0.5) 0%, rgba(16, 26, 22, 0.66) 45%, rgba(16, 26, 22, 0.78) 100%);
+  }
+  .about-image-backdrop { inset: 20px -8px -12px 20px; }
+}

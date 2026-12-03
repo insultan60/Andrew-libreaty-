@@ -12,11 +12,11 @@ export const metadata: Metadata = {
 };
 
 const HERO_GALLERY = [
-  { src: "/images/sold-studio-city.jpg", alt: "Modern residence, Studio City" },
-  { src: "/images/sold-sherman-oaks.jpg", alt: "Traditional home, Sherman Oaks" },
-  { src: "/images/sold-hollywood-hills.jpg", alt: "Estate with pool, Hollywood Hills" },
-  { src: "/images/sold-toluca-lake.jpg", alt: "Architectural home, Toluca Lake" },
-  { src: "/images/sold-canyon-midcentury.jpg", alt: "Mid-century home, Los Angeles" },
+  { src: "/images/listings/canton-pool-dusk.webp", alt: "Pool and rear of a modern ranch home, Studio City" },
+  { src: "/images/listings/hermanos-front.webp", alt: "Craftsman-style home with front garden" },
+  { src: "/images/listings/canton-living.webp", alt: "Open living and dining room, Studio City listing" },
+  { src: "/images/listings/hermanos-backyard-dusk.webp", alt: "Backyard lawn and balcony at dusk" },
+  { src: "/images/listings/canton-front-dusk.webp", alt: "Modern ranch home at dusk, Studio City" },
 ];
 
 type Member = {

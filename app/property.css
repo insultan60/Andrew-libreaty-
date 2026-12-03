@@ -213,7 +213,10 @@
   .prop-mls-card[data-beside="2"] { grid-column: 1 / -1; }
 }
 @media (max-width: 680px) {
-  .prop-hero-gallery { grid-template-columns: 1fr 1fr; gap: 12px; }
+  /* The desktop overlap (-22px) puts the title on top of the photos at this
+     size, so on phones it sits above them, as on the Team page. */
+  .prop-hero { padding: 40px 0 56px; }
+  .prop-hero-gallery { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
   .prop-hero-gallery .prop-tile:nth-child(1),
   .prop-hero-gallery .prop-tile:nth-child(2) { height: clamp(150px, 40vw, 240px); }
   .prop-hero-gallery .prop-tile:nth-child(3) { grid-column: 1 / -1; height: clamp(180px, 52vw, 260px); }

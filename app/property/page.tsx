@@ -12,9 +12,9 @@ export const metadata: Metadata = {
 };
 
 const HERO_GALLERY = [
-  { src: "/images/sold-studio-city.jpg", alt: "Modern hillside residence, Studio City" },
-  { src: "/images/sold-hollywood-hills.jpg", alt: "Luxury estate with pool, Hollywood Hills" },
-  { src: "/images/sold-toluca-lake.jpg", alt: "Architectural glass home, Toluca Lake" },
+  { src: "/images/listings/canton-pool-dusk.webp", alt: "Pool and lit rear of a modern ranch home on Canton Drive, Studio City" },
+  { src: "/images/listings/hermanos-front-dusk.webp", alt: "Craftsman-style home with front garden at dusk, below the mountains" },
+  { src: "/images/listings/canton-front-dusk.webp", alt: "Front of a modern ranch home on Canton Drive, Studio City, at dusk" },
 ];
 
 /* Rendered at the foot of the page; the Faq component emits the matching

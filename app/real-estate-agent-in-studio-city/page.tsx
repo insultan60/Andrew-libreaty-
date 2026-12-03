@@ -268,7 +268,7 @@ export default async function StudioCityPage() {
       </section>
 
       {/* 2. LOCAL INTRO, PROOF ROW AND BUY / SELL / INVEST CARDS */}
-      <section className="sc-section sc-bg-ivory" id="intro">
+      <section className="sc-section sc-bg-ivory sc-paths" id="intro">
         <div className="container">
           <div className="sc-section-head">
             <span className="sc-eyebrow">YOUR LOCAL AGENT</span>

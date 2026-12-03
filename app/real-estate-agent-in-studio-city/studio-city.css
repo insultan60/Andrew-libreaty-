@@ -1544,3 +1544,15 @@
 .sc-faq-group .sc-faq-item::before { content: "Q"; position: absolute; left: 0; top: 18px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 700; background: var(--sc-gold); color: #fff; }
 .sc-faq-group .sc-faq-item dt { font-size: 1.02rem; line-height: 1.4; margin-top: 3px; }
 @media (max-width: 560px) { .sc-faq-group { padding: 18px 18px 4px; } }
+
+/* The cards now sit under the intro proof row (a light section), so they take
+   the .sc-paths light styling, keep space above them, and style their h3
+   headings the way the old h2 headings were. */
+#intro.sc-paths .sc-hero-action-grid { margin-top: 40px; }
+.sc-hero-action-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.sc-paths .sc-hero-action-card h3 { color: var(--sc-text-main); }

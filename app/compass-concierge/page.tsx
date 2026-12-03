@@ -218,7 +218,7 @@ export default function ConciergePage() {
           <div className="cc-steps-grid">
             <div className="cc-steps-media">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/images/sold-studio-city.jpg" alt="Homeowners planning improvements" loading="lazy" />
+              <img src="/images/listings/canton-kitchen.webp" alt="Renovated kitchen with wood cabinets and an island" loading="lazy" />
             </div>
             <div className="cc-steps-list">
               {STEPS.map((step, i) => (

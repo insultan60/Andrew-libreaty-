@@ -20,7 +20,7 @@ export const LIFESTYLE_ITEMS: LifestyleItem[] = [
     num: "02",
     title: "The Residential Flats",
     desc: "Quiet, tree-lined streets sit behind the boulevard. Pockets such as Colfax Meadows hold 1920s to 1950s homes on regular lots. I compare each house with sales on its own blocks, because one street can price differently from the next.",
-    img: "/images/sold-studio-city.jpg",
+    img: "/images/listings/canton-front-dusk.webp",
     captionTitle: "The Tree-Lined Flats",
     captionSub: "Generous lots, peaceful residential streets & strong school boundaries",
   },
