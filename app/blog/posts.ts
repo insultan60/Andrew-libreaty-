@@ -58,6 +58,7 @@ export const TITLES = {
   propertyStudioCity: "Property for Sale in Studio City, CA",
   sellStudioCity: "How to Sell Your House in Studio City",
   aduStudioCity: "ADU Studio City: Rules, Costs and Resale Value",
+  restaurantsStudioCity: "Best Restaurants in Studio City",
 } as const;
 
 export function slugify(s: string): string {
@@ -106,6 +107,22 @@ const FEATURED_RAW: RawPost = {
  * and both came back on their own when the second article landed here.
  */
 const POSTS_RAW: RawPost[] = [
+  {
+    category: "Neighborhoods",
+    title: TITLES.restaurantsStudioCity,
+    h1: "Best Restaurants in Studio City",
+    excerpt:
+      "Where Studio City locals eat: Thai food on Ventura Boulevard, Asanebo for sushi, Black Market for a casual night, and a look back at The Bellwether.",
+    metaTitle: "Best Restaurants in Studio City: Where Locals Eat (2026)",
+    metaDescription:
+      "Looking for the best restaurants in Studio City? See top Thai, sushi and Ventura Blvd picks, plus a look back at The Bellwether.",
+    date: "Dec 7, 2026",
+    read: "5 min read",
+    img: "/images/studio-city.jpg",
+    imgWidth: 900,
+    imgHeight: 562,
+    tags: ["Studio City", "Neighborhood Guides", "Restaurants", "Ventura Blvd"],
+  },
   {
     category: "Selling Strategy",
     title: TITLES.sellStudioCity,

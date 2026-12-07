@@ -17,6 +17,7 @@ import RealEstateNegotiationTipsForBuyers, { FAQS as NEGOTIATION_TIPS_FAQS } fro
 import BuyingACondoInLosAngeles, { FAQS as CONDO_FAQS } from "./buying-a-condo-in-los-angeles";
 import TopRealEstateAgentsInStudioCity, { FAQS as TOP_AGENTS_SC_FAQS } from "./top-real-estate-agents-in-studio-city";
 import PropertyForSaleInStudioCityCa, { FAQS as PROPERTY_SC_FAQS } from "./property-for-sale-in-studio-city-ca";
+import BestRestaurantsInStudioCity, { FAQS as RESTAURANTS_SC_FAQS } from "./best-restaurants-in-studio-city";
 import HowToSellYourHouseInStudioCity, { FAQS as SELL_SC_FAQS } from "./how-to-sell-your-house-in-studio-city";
 import AduStudioCityRulesCostsResaleValue, { FAQS as ADU_SC_FAQS } from "./adu-studio-city-rules-costs-resale-value";
 
@@ -51,6 +52,7 @@ export const BODIES: Record<string, ComponentType> = {
   [slugify(TITLES.propertyStudioCity)]: PropertyForSaleInStudioCityCa,
   [slugify(TITLES.sellStudioCity)]: HowToSellYourHouseInStudioCity,
   [slugify(TITLES.aduStudioCity)]: AduStudioCityRulesCostsResaleValue,
+  [slugify(TITLES.restaurantsStudioCity)]: BestRestaurantsInStudioCity,
 };
 
 /**
@@ -81,6 +83,7 @@ export const FAQS_BY_SLUG: Record<string, { q: string; a: string }[]> = {
   [slugify(TITLES.propertyStudioCity)]: PROPERTY_SC_FAQS,
   [slugify(TITLES.sellStudioCity)]: SELL_SC_FAQS,
   [slugify(TITLES.aduStudioCity)]: ADU_SC_FAQS,
+  [slugify(TITLES.restaurantsStudioCity)]: RESTAURANTS_SC_FAQS,
 };
 
 /**
