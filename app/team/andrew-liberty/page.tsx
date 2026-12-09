@@ -19,7 +19,7 @@ const SOCIALS = [
   { label: "Instagram", href: "https://www.instagram.com/iamandrewliberty?igsi=cnZ3c3g4dmxsdWdu", Icon: InstagramIcon },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/andrew-liberty-7768431a9", Icon: LinkedInIcon },
   { label: "Compass agent profile", href: "https://www.compass.com/agents/andrew-liberty/", Icon: CompassIcon },
-  { label: "Google Reviews", href: "https://share.google/sbU7WzKUX9hpNJfOj", Icon: StarIcon },
+  { label: "Google Reviews", href: "https://share.google/iiJsSuOxtqMNaGl66", Icon: StarIcon },
 ];
 
 export default function AndrewLibertyPage() {

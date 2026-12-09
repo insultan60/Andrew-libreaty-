@@ -113,6 +113,7 @@ export const AGENT = {
     "https://www.youtube.com/@andrewlibertyrealestate",
     "https://www.facebook.com/andrew.liberty.90/",
     "https://www.compass.com/agents/andrew-liberty/",
+    "https://share.google/iiJsSuOxtqMNaGl66",
   ],
 
   /**

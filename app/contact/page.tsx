@@ -11,7 +11,7 @@ const SOCIALS = [
   { label: "Facebook", href: "https://www.facebook.com/andrew.liberty.90?mibextid=wwXIfr", Icon: FacebookIcon },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/andrew-liberty-7768431a9", Icon: LinkedInIcon },
   { label: "Compass agent profile", href: "https://www.compass.com/agents/andrew-liberty/", Icon: CompassIcon },
-  { label: "Google Reviews", href: "https://share.google/sbU7WzKUX9hpNJfOj", Icon: StarIcon },
+  { label: "Google Reviews", href: "https://share.google/iiJsSuOxtqMNaGl66", Icon: StarIcon },
 ];
 
 export const metadata: Metadata = {
