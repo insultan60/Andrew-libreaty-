@@ -42,9 +42,9 @@ const instrumentSerif = Instrument_Serif({
   display: "swap",
 });
 
-const TITLE = "Andrew Liberty Team — Strategic Real Estate in Los Angeles";
+const TITLE = "Andrew Liberty Team — Strategic Real Estate in Studio City and Los Angeles";
 const DESCRIPTION =
-  "Good moves aren't accidental. Strategic real estate guidance for buyers, sellers, and investors across Los Angeles. Andrew Liberty Team, Compass.";
+  "Good moves aren't accidental. Strategic real estate guidance for buyers, sellers, and investors across Studio City and Los Angeles. Andrew Liberty Team, Compass.";
 
 export const metadata: Metadata = {
   // Without metadataBase every canonical and og:image resolves as a relative

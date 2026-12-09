@@ -14,12 +14,13 @@ import "./client-stories.css";
 
 const TITLE = "Client Stories — Andrew Liberty Team | Real Client Experiences";
 const DESCRIPTION =
-  "Watch clients of the Andrew Liberty Team at Compass share, in their own words, what it was like to buy and sell homes in Los Angeles.";
+  "Watch clients of the Andrew Liberty Team at Compass share, in their own words, what it was like to buy and sell homes in Studio City and Los Angeles.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/client-stories" },
+  twitter: { title: TITLE, description: DESCRIPTION },
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

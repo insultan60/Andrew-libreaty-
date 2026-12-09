@@ -5,7 +5,7 @@ import { fetchRawListingsServer } from "@/lib/idxServer";
 import Faq, { type FaqItem } from "../components/home/Faq";
 
 export const metadata: Metadata = {
-  title: "Los Angeles Home Listings and Sales | Andrew Liberty",
+  title: "Studio City & Los Angeles Home Listings and Sales | Andrew Liberty",
   description:
     "Featured listings and past transactions from the Andrew Liberty Team — strategic real estate across Studio City, Sherman Oaks, the Hollywood Hills and greater Los Angeles.",
   alternates: { canonical: "/property" },
@@ -91,7 +91,7 @@ export default async function PropertiesPage() {
       <section className="prop-section prop-intro">
         <div className="container">
           <div className="section-head reveal">
-            <h1 className="section-title">Los Angeles Home Listings, Hand-Picked by Andrew</h1>
+            <h1 className="section-title">Studio City & Los Angeles Home Listings, Hand-Picked by Andrew</h1>
             <p className="section-sub">
               From Studio City to Tarzana, see the Los Angeles home listings Andrew Liberty has on the
               market and the homes he has recently sold. Select any home to view photos, price, beds,

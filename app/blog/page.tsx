@@ -12,9 +12,9 @@ const ClockIcon = () => (
 );
 
 export const metadata: Metadata = {
-  title: "The Liberty Journal — Andrew Liberty Team | LA Real Estate Insights",
+  title: "The Liberty Journal — Andrew Liberty Team | Studio City & LA Real Estate Insights",
   description:
-    "Market perspective, delivered with clarity — strategic insights on Los Angeles real estate: neighborhoods, timing, and the decisions that matter.",
+    "Market perspective, delivered with clarity — strategic insights on Studio City and Los Angeles real estate: neighborhoods, timing, and the decisions that matter.",
   alternates: { canonical: "/blog" },
 };
 
@@ -29,7 +29,7 @@ export default function BlogPage() {
             <p className="eyebrow">The Liberty Brief</p>
             <h1 className="bl-hero-title">Market Perspective, Delivered with Clarity</h1>
             <p className="bl-hero-sub">
-              Strategic insights on LA real estate — neighborhoods, pricing, and the moves that matter.
+              Strategic insights on Studio City and LA real estate — neighborhoods, pricing, and the moves that matter.
             </p>
           </div>
           <div className="bl-hero-stat">

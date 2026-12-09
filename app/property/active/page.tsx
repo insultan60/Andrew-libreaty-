@@ -4,7 +4,7 @@ import ActiveListingsSection from "./ActiveListingsSection";
 import { fetchRawListingsServer } from "@/lib/idxServer";
 import { mlsSearch } from "@/lib/mlsSearch";
 
-const TITLE = "Active Listings — Andrew Liberty Team | Los Angeles Real Estate";
+const TITLE = "Active Listings — Andrew Liberty Team | Studio City & Los Angeles Real Estate";
 const DESCRIPTION =
   "Every home currently on the market with the Andrew Liberty Team across Studio City, Sherman Oaks, the Hollywood Hills and greater Los Angeles.";
 

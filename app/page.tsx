@@ -30,7 +30,7 @@ import {
 const HOME_TITLE = "Los Angeles Real Estate Agent | Studio City | Andrew Liberty";
 
 const HOME_DESCRIPTION =
-  "Andrew Liberty is a Los Angeles real estate agent based in Studio City. Buy, sell, or invest in Studio City, the Valley, and LA. Book a free consultation.";
+  "Andrew Liberty is a Studio City real estate agent. Buy, sell, or invest in Studio City, the Valley, and across Los Angeles. Book a free consultation.";
 
 export const metadata: Metadata = {
   title: HOME_TITLE,
@@ -80,10 +80,10 @@ export const metadata: Metadata = {
 /* Repeated verbatim on the WebSite and WebPage nodes in the supplied schema,
    so they are declared once here rather than typed out twice. */
 const SITE_KEYWORDS =
-  "real estate agent in Los Angeles, Los Angeles real estate agent, Andrew Liberty";
+  "real estate agent in Studio City, Studio City real estate agent, real estate agent in Los Angeles, Los Angeles real estate agent, Andrew Liberty";
 
 const AGENT_KEYWORDS =
-  "real estate agent in Los Angeles, Los Angeles real estate agent, Studio City real estate agent, Compass agent";
+  "real estate agent in Studio City, Studio City real estate agent, real estate agent in Los Angeles, Los Angeles real estate agent, Compass agent";
 
 /* November 2026 homepage brief: section copy passed into the shared home
    components, so other pages that reuse them keep their own defaults. */
@@ -134,7 +134,7 @@ const IDENTITY = {
       name: AGENT.name,
       alternateName: ["Andrew Liberty Team", "andrewliberty.com"],
       description:
-        "Official website of Andrew Liberty, a Certified Real Estate Negotiation Expert with Compass, offering strategic guidance for buyers, sellers, and investors across Los Angeles.",
+        "Official website of Andrew Liberty, a Certified Real Estate Negotiation Expert with Compass, offering strategic guidance for buyers, sellers, and investors across Studio City and Los Angeles.",
       keywords: SITE_KEYWORDS,
       inLanguage: "en-US",
       publisher: { "@id": `${SITE_URL}/#agent` },
@@ -189,7 +189,7 @@ const IDENTITY = {
       name: AGENT.name,
       alternateName: [AGENT.legalName, "Andrew R. Liberty"],
       description:
-        "Andrew Liberty is a Los Angeles real estate agent, Certified Real Estate Negotiation Expert, and actor. With a background in commercial real estate, he advises buyers, sellers, and investors across Los Angeles.",
+        "Andrew Liberty is a Studio City real estate agent, Certified Real Estate Negotiation Expert, and actor. With a background in commercial real estate, he advises buyers, sellers, and investors across Studio City and Los Angeles.",
       url: SITE_URL,
       image: abs(AGENT.image),
       email: AGENT.email,
@@ -201,6 +201,7 @@ const IDENTITY = {
       ],
       identifier: AGENT.licence,
       knowsAbout: [
+        "Real estate agent in Studio City",
         "Real estate agent in Los Angeles",
         "Los Angeles real estate",
         "Real estate negotiation",

@@ -9,7 +9,7 @@ import {
 export const metadata: Metadata = {
   title: "Andrew Liberty — Founder & Lead Agent | Andrew Liberty Team",
   description:
-    "Andrew Liberty is a Los Angeles based REALTOR® and certified Real Estate Negotiation Expert, blending strategy and real-world experience to help clients move forward with clarity.",
+    "Andrew Liberty is a Studio City based REALTOR® and certified Real Estate Negotiation Expert, blending strategy and real-world experience to help clients move forward with clarity.",
   alternates: { canonical: "/team/andrew-liberty" },
 };
 
@@ -36,7 +36,7 @@ export default function AndrewLibertyPage() {
             <h1 className="ag-hero-name">Andrew Liberty</h1>
             <p className="ag-hero-role">Founder &amp; Lead Agent</p>
             <p className="ag-hero-bio">
-              Andrew Liberty is a Los Angeles based REALTOR® and certified Real Estate Negotiation
+              Andrew Liberty is a Studio City based REALTOR® and certified Real Estate Negotiation
               Expert who brings a strong mix of strategy and real-world experience to his work. With a
               background in commercial real estate, he has a sharp eye for value and opportunity —
               whether that&rsquo;s a single-family home, an income property, or a development play.
@@ -143,7 +143,7 @@ export default function AndrewLibertyPage() {
           <div className="ag-story-cols">
             <div>
               <p>
-                Andrew Liberty is a Los Angeles based REALTOR® and certified Real Estate Negotiation
+                Andrew Liberty is a Studio City based REALTOR® and certified Real Estate Negotiation
                 Expert who brings a strong mix of strategy and real-world experience to his work. With
                 a background in commercial real estate, he has a sharp eye for value and opportunity,
                 whether that is a single-family home, an income property, or a development play.

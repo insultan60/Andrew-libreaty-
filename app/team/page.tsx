@@ -5,9 +5,9 @@ import PastTransactions from "./PastTransactions";
 import { SmsIcon } from "../components/vuesax";
 
 export const metadata: Metadata = {
-  title: "Meet the Team — Andrew Liberty Team | Los Angeles Real Estate",
+  title: "Meet the Team — Andrew Liberty Team | Studio City & Los Angeles Real Estate",
   description:
-    "A collective of dedicated professionals committed to delivering an extraordinary real estate experience across Los Angeles — the Andrew Liberty Team at Compass.",
+    "A collective of dedicated professionals committed to delivering an extraordinary real estate experience across Studio City and Los Angeles — the Andrew Liberty Team at Compass.",
   alternates: { canonical: "/team" },
 };
 
@@ -27,7 +27,7 @@ const TEAM: Member[] = [
   {
     name: "Andrew Liberty", role: "REALTOR®", meta: "License #01965696",
     img: "/team/andrew-liberty.png", href: "/team/andrew-liberty",
-    bio: "A Los Angeles based REALTOR® and certified Real Estate Negotiation Expert who brings a strong mix of strategy and real-world experience.",
+    bio: "A Studio City based REALTOR® and certified Real Estate Negotiation Expert who brings a strong mix of strategy and real-world experience.",
     specialties: ["Luxury Residential", "Historic Estates", "Relocation"],
   },
   { name: "Liza Calzoni", role: "REALTOR®", meta: "License Number # 02246252", img: "/team/lisa-cabrera.png" },

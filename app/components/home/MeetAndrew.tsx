@@ -17,7 +17,7 @@ const SOCIALS = AGENT.sameAs.flatMap((href) => {
 });
 
 const DEFAULT_BIO = [
-  "I’m a Los Angeles based REALTOR® and Certified Real Estate Negotiation Expert who combines strategic thinking with real-world experience. With a background in commercial real estate, I bring a sharp eye for value and opportunity, whether that is a single-family home, an income property, or a development play.",
+  "I’m a Studio City based REALTOR® and Certified Real Estate Negotiation Expert who combines strategic thinking with real-world experience. With a background in commercial real estate, I bring a sharp eye for value and opportunity, whether that is a single-family home, an income property, or a development play.",
   "I work with both investors and homebuyers, often taking on the role of advisor as much as agent. I’m hands-on, thoughtful, and focused on helping clients make smart decisions without overcomplicating the process. I do the research, look at the numbers, and make sure my clients feel confident every step of the way.",
 ];
 

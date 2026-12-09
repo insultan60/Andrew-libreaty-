@@ -15,9 +15,9 @@ const SOCIALS = [
 ];
 
 export const metadata: Metadata = {
-  title: "Contact — Andrew Liberty Team | Los Angeles Real Estate",
+  title: "Contact — Andrew Liberty Team | Studio City & Los Angeles Real Estate",
   description:
-    "Get in touch with the Andrew Liberty Team — call, email, or send a message about buying, selling, or investing in Los Angeles real estate.",
+    "Get in touch with the Andrew Liberty Team — call, email, or send a message about buying, selling, or investing in Studio City and Los Angeles real estate.",
   alternates: { canonical: "/contact" },
 };
 

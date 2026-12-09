@@ -148,7 +148,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                   <p className="ar-author-name">Andrew Liberty</p>
                   <p className="ar-author-role">Founder &amp; Lead Agent</p>
                   <p className="ar-author-bio">
-                    A Los Angeles based REALTOR® and certified Real Estate Negotiation Expert, Andrew
+                    A Studio City based REALTOR® and certified Real Estate Negotiation Expert, Andrew
                     blends strategy and real-world experience to help clients move forward with clarity —
                     across Studio City and greater LA.
                   </p>

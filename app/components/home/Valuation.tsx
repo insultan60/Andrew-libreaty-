@@ -18,7 +18,7 @@ type Props = {
 export default function Valuation({
   eyebrow = "Free & Confidential",
   title = "How Much Is Your Home Worth?",
-  sub = "Get an instant property valuation and expert guidance from Andrew Liberty, your Los Angeles real estate advisor.",
+  sub = "Get an instant property valuation and expert guidance from Andrew Liberty, your Studio City real estate advisor.",
   image = "/images/valuation-interior.jpg",
   imageAlt = "Sunlit luxury living room interior",
 }: Props = {}) {

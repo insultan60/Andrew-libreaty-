@@ -4,7 +4,7 @@ import JsonLd from "../components/JsonLd";
 import { abs } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Neighborhoods — Andrew Liberty Team | Los Angeles Real Estate",
+  title: "Neighborhoods — Andrew Liberty Team | Studio City & Los Angeles Real Estate",
   description:
     "The Los Angeles neighborhoods the Andrew Liberty Team knows best — Studio City, Laurel Canyon, the Hollywood Hills, Sherman Oaks, Valley Village and Pasadena.",
   alternates: { canonical: "/neighborhoods" },
@@ -75,12 +75,12 @@ const COLLECTION = {
   "@type": "CollectionPage",
   "@id": `${abs("/neighborhoods")}#webpage`,
   url: abs("/neighborhoods"),
-  name: "Los Angeles Neighborhood Guide",
+  name: "Studio City & Los Angeles Neighborhood Guide",
   description:
     "Compare Los Angeles neighborhoods by price, home type, and lifestyle, from Studio City and Sherman Oaks to Laurel Canyon and the Hollywood Hills.",
   mainEntity: {
     "@type": "ItemList",
-    name: "Los Angeles neighborhoods served by Andrew Liberty",
+    name: "Studio City and Los Angeles neighborhoods served by Andrew Liberty",
     numberOfItems: LISTED_AREAS.length,
     itemListElement: LISTED_AREAS.map((a, i) => ({
       "@type": "ListItem",

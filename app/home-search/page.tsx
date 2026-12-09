@@ -5,7 +5,7 @@ import { fetchRawListingsServer } from "@/lib/idxServer";
 import { isAreaKey } from "@/lib/areas";
 import { stateFromParams } from "./listings";
 
-const TITLE = "Los Angeles Homes for Sale | Andrew Liberty";
+const TITLE = "Studio City & Los Angeles Homes for Sale | Andrew Liberty";
 const DESCRIPTION =
   "Search homes for sale in Los Angeles, including Studio City, Sherman Oaks, and the Hollywood Hills. Filter by price, beds, baths, and property type with Andrew Liberty.";
 

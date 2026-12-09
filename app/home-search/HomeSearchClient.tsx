@@ -457,7 +457,7 @@ export default function HomeSearchClient({
             <div className="results-head">
               <div>
                 <h1 className="results-title">
-                  {headingLead} in {areaLabel || "Los Angeles"}
+                  {headingLead} in {areaLabel || "Studio City & Los Angeles"}
                 </h1>
                 <p className="results-intro">
                   {areaLabel ? (
@@ -467,13 +467,13 @@ export default function HomeSearchClient({
                       <button type="button" className="hs-area-clear" onClick={() => patch({ area: "" })}>
                         search all of Los Angeles
                       </button>
-                      . Andrew Liberty, a Los Angeles buyer agent, can schedule a tour.
+                      . Andrew Liberty, a Studio City buyer agent, can schedule a tour.
                     </>
                   ) : (
                     <>
                       Search homes for sale in Los Angeles, CA, including Studio City, Sherman Oaks, and the
                       Hollywood Hills. Filter listings by price, bedrooms, bathrooms, and property type to match
-                      your budget. Andrew Liberty, a Los Angeles buyer agent, can schedule a tour.
+                      your budget. Andrew Liberty, a Studio City buyer agent, can schedule a tour.
                     </>
                   )}
                 </p>
