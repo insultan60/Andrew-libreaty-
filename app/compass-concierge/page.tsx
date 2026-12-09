@@ -1,3 +1,4 @@
+import { GMB_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import { ArrowRight } from "../components/icons";
 import { SmsIcon, LocationIcon, CallIcon } from "../components/vuesax";
@@ -115,7 +116,7 @@ export default function ConciergePage() {
               <p className="cc-contact-line">
                 <a href="mailto:andrew.liberty@compass.com" target="_blank" rel="noopener noreferrer">andrew.liberty@compass.com</a> · (310) 709-0581
               </p>
-              <p className="cc-contact-line">12001 Ventura Pl Ste 100, Studio City, CA 91604</p>
+              <p className="cc-contact-line"><a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="addr-link" aria-label="Andrew Liberty Team on Google">12001 Ventura Pl Ste 100, Studio City, CA 91604</a></p>
               <p className="cc-contact-line">Compass California, Inc. · CA DRE# 01991628</p>
             </div>
             <a href="#get-started" className="btn btn-gold btn-magnetic">
@@ -340,7 +341,7 @@ export default function ConciergePage() {
                 <span className="cc-touch-row-ic"><LocationIcon /></span>
                 <div>
                   <p className="cc-touch-row-label">Office</p>
-                  <p className="cc-touch-row-val">12001 Ventura Pl Ste 100, Studio City, CA 91604</p>
+                  <p className="cc-touch-row-val"><a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="addr-link" aria-label="Andrew Liberty Team on Google">12001 Ventura Pl Ste 100, Studio City, CA 91604</a></p>
                 </div>
               </div>
               <div className="cc-touch-row">

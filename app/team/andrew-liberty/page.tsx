@@ -1,3 +1,4 @@
+import { GMB_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import { ArrowRight } from "../../components/icons";
 import PhoneLink, { PHONE_DISPLAY } from "../../components/PhoneLink";
@@ -82,7 +83,7 @@ export default function AndrewLibertyPage() {
             <article className="ag-card">
               <span className="ag-card-ic"><LocationIcon /></span>
               <p className="ag-card-label">Office</p>
-              <p className="ag-card-text">12001 Ventura Pl Ste 100, Studio City, CA 91604</p>
+              <p className="ag-card-text"><a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="addr-link" aria-label="Andrew Liberty Team on Google">12001 Ventura Pl Ste 100, Studio City, CA 91604</a></p>
             </article>
 
             <article className="ag-card">

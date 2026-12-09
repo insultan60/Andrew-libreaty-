@@ -1,3 +1,4 @@
+import { GMB_URL } from "@/lib/site";
 import { FacebookIcon, InstagramIcon, LinkedInIcon, CompassIcon, StarIcon } from "./vuesax";
 import PhoneLink from "./PhoneLink";
 
@@ -51,9 +52,11 @@ export default function Footer() {
               <PhoneLink className="footer-link" />
             </li>
             <li>
-              12001 Ventura Pl Ste 100
-              <br />
-              Studio City, CA 91604
+              <a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="addr-link" aria-label="Andrew Liberty Team on Google">
+                12001 Ventura Pl Ste 100
+                <br />
+                Studio City, CA 91604
+              </a>
             </li>
           </ul>
         </div>

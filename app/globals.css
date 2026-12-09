@@ -1447,3 +1447,7 @@ ul, ol { list-style: none; }
   }
   .about-image-backdrop { inset: 20px -8px -12px 20px; }
 }
+
+/* Office address linking to the Google Business Profile */
+.addr-link { color: inherit; text-decoration: none; }
+.addr-link:hover { text-decoration: underline; text-underline-offset: 3px; }

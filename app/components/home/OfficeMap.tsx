@@ -1,5 +1,6 @@
 "use client";
 
+import { GMB_URL } from "@/lib/site";
 import { useMemo } from "react";
 import MapPanel, { type OfficeMarker } from "../../home-search/MapPanel";
 import { useIdxListings } from "@/hooks/useIdxListings";
@@ -20,7 +21,7 @@ export default function OfficeMap() {
         <div className="contact-map-head">
           <p className="eyebrow">Based in Studio City, serving Los Angeles</p>
           <h2 className="contact-map-title">Visit Andrew’s Studio City Office</h2>
-          <p className="contact-map-addr">12001 Ventura Pl, Ste 100, Studio City, CA 91604</p>
+          <p className="contact-map-addr"><a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="addr-link" aria-label="Andrew Liberty Team on Google">12001 Ventura Pl, Ste 100, Studio City, CA 91604</a></p>
           <p className="contact-map-addr">
             Monday to Sunday, 8:00 AM to 7:00 PM ·{" "}
             <a href="tel:+13107090581" className="inline-link">(310) 709-0581</a> ·{" "}

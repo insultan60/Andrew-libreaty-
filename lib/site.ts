@@ -190,3 +190,6 @@ export const AREAS_SERVED = [
   "Laurel Canyon, Los Angeles, CA",
   "Pasadena, CA",
 ] as const;
+
+/** Google Business Profile; the office address links here. */
+export const GMB_URL = "https://share.google/iiJsSuOxtqMNaGl66";

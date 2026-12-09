@@ -1,3 +1,4 @@
+import { GMB_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import ContactForm from "./ContactForm";
 import PhoneLink from "../components/PhoneLink";
@@ -79,9 +80,11 @@ export default function ContactPage() {
             <div>
               <p className="contact-item-label">Address</p>
               <p className="contact-item-val">
-                12001 Ventura Pl Ste 100
-                <br />
-                Studio City, CA 91604
+                <a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="addr-link" aria-label="Andrew Liberty Team on Google">
+                  12001 Ventura Pl Ste 100
+                  <br />
+                  Studio City, CA 91604
+                </a>
               </p>
             </div>
           </div>
@@ -115,7 +118,7 @@ export default function ContactPage() {
         <div className="contact-map-head">
           <p className="eyebrow">Find Us</p>
           <h2 className="contact-map-title">Visit the Office</h2>
-          <p className="contact-map-addr">12001 Ventura Pl Ste 100, Studio City, CA 91604</p>
+          <p className="contact-map-addr"><a href={GMB_URL} target="_blank" rel="noopener noreferrer" className="addr-link" aria-label="Andrew Liberty Team on Google">12001 Ventura Pl Ste 100, Studio City, CA 91604</a></p>
         </div>
         <PropertyMap lat={34.1479} lng={-118.396} label="Andrew Liberty Team" />
       </div>
