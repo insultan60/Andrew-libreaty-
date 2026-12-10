@@ -59,6 +59,8 @@ export const TITLES = {
   sellStudioCity: "How to Sell Your House in Studio City",
   aduStudioCity: "ADU Studio City: Rules, Costs and Resale Value",
   restaurantsStudioCity: "Best Restaurants in Studio City",
+  roomAdditionStudioCity: "Room Addition Studio City",
+  zipStudioCity: "Studio City CA ZIP Code",
 } as const;
 
 export function slugify(s: string): string {
@@ -107,6 +109,38 @@ const FEATURED_RAW: RawPost = {
  * and both came back on their own when the second article landed here.
  */
 const POSTS_RAW: RawPost[] = [
+  {
+    category: "Investment",
+    title: TITLES.roomAdditionStudioCity,
+    h1: "Room Addition vs Remodel vs ADU: What Adds the Most Value in Studio City",
+    excerpt:
+      "Room addition, remodel or ADU? How the three compare on cost and resale value in Studio City, with Los Angeles Cost vs. Value data and a simple way to decide.",
+    metaTitle: "Room Addition in Studio City vs Remodel vs ADU",
+    metaDescription:
+      "Planning a room addition in Studio City? Compare cost and resale value against a remodel or ADU, with Los Angeles data and a local agent's view.",
+    date: "Dec 10, 2026",
+    read: "7 min read",
+    img: "/images/blog/room-addition-studio-city.webp",
+    imgWidth: 1600,
+    imgHeight: 960,
+    tags: ["Studio City", "Room Addition", "Remodeling", "ADU", "Home Value"],
+  },
+  {
+    category: "Neighborhoods",
+    title: TITLES.zipStudioCity,
+    h1: "Studio City ZIP Codes, Area Code, Population and Sales Tax",
+    excerpt:
+      "Studio City's ZIP codes, the 818 and 747 area codes, population figures and the current 10.25% sales tax, all in one place for anyone planning a move.",
+    metaTitle: "Studio City, CA ZIP Code, Area Code & Sales Tax",
+    metaDescription:
+      "Studio City, CA ZIP codes are 91604, 91602, 91607 and PO Box 91614. See area codes 818 and 747, population figures and the current 10.25% sales tax.",
+    date: "Dec 10, 2026",
+    read: "6 min read",
+    img: "/images/blog/studio-city-ca-zip-code.webp",
+    imgWidth: 1600,
+    imgHeight: 960,
+    tags: ["Studio City", "ZIP Codes", "Area Code", "Sales Tax", "Relocation"],
+  },
   {
     category: "Neighborhoods",
     title: TITLES.restaurantsStudioCity,

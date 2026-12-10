@@ -20,6 +20,8 @@ import PropertyForSaleInStudioCityCa, { FAQS as PROPERTY_SC_FAQS } from "./prope
 import BestRestaurantsInStudioCity, { FAQS as RESTAURANTS_SC_FAQS } from "./best-restaurants-in-studio-city";
 import HowToSellYourHouseInStudioCity, { FAQS as SELL_SC_FAQS } from "./how-to-sell-your-house-in-studio-city";
 import AduStudioCityRulesCostsResaleValue, { FAQS as ADU_SC_FAQS } from "./adu-studio-city-rules-costs-resale-value";
+import RoomAdditionStudioCity, { FAQS as ROOM_ADDITION_SC_FAQS } from "./room-addition-studio-city";
+import StudioCityCaZipCode, { FAQS as ZIP_SC_FAQS } from "./studio-city-ca-zip-code";
 
 /**
  * Slug -> article body.
@@ -53,6 +55,8 @@ export const BODIES: Record<string, ComponentType> = {
   [slugify(TITLES.sellStudioCity)]: HowToSellYourHouseInStudioCity,
   [slugify(TITLES.aduStudioCity)]: AduStudioCityRulesCostsResaleValue,
   [slugify(TITLES.restaurantsStudioCity)]: BestRestaurantsInStudioCity,
+  [slugify(TITLES.roomAdditionStudioCity)]: RoomAdditionStudioCity,
+  [slugify(TITLES.zipStudioCity)]: StudioCityCaZipCode,
 };
 
 /**
@@ -84,6 +88,8 @@ export const FAQS_BY_SLUG: Record<string, { q: string; a: string }[]> = {
   [slugify(TITLES.sellStudioCity)]: SELL_SC_FAQS,
   [slugify(TITLES.aduStudioCity)]: ADU_SC_FAQS,
   [slugify(TITLES.restaurantsStudioCity)]: RESTAURANTS_SC_FAQS,
+  [slugify(TITLES.roomAdditionStudioCity)]: ROOM_ADDITION_SC_FAQS,
+  [slugify(TITLES.zipStudioCity)]: ZIP_SC_FAQS,
 };
 
 /**
