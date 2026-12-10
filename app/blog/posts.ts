@@ -152,9 +152,9 @@ const POSTS_RAW: RawPost[] = [
       "Looking for the best restaurants in Studio City? See top Thai, sushi and Ventura Blvd picks, plus a look back at The Bellwether.",
     date: "Dec 7, 2026",
     read: "5 min read",
-    img: "/images/studio-city.jpg",
-    imgWidth: 900,
-    imgHeight: 562,
+    img: "/images/blog/best-restaurants-in-studio-city.webp",
+    imgWidth: 1600,
+    imgHeight: 960,
     tags: ["Studio City", "Neighborhood Guides", "Restaurants", "Ventura Blvd"],
   },
   {
@@ -170,7 +170,7 @@ const POSTS_RAW: RawPost[] = [
     read: "9 min read",
     img: "/images/blog/how-to-sell-your-house-in-studio-city.webp",
     imgWidth: 1600,
-    imgHeight: 1068,
+    imgHeight: 960,
     tags: ["Selling Strategy", "Studio City", "Net Sheet", "Hillside"],
   },
   {
@@ -223,8 +223,8 @@ const POSTS_RAW: RawPost[] = [
     date: "Nov 27, 2026",
     read: "8 min read",
     img: "/images/blog/top-real-estate-agents-in-studio-city.webp",
-    imgWidth: 800,
-    imgHeight: 534,
+    imgWidth: 1600,
+    imgHeight: 960,
     tags: ["Buying Tips", "Selling Strategy", "Studio City", "Choosing an Agent"],
   },
   {
@@ -237,10 +237,9 @@ const POSTS_RAW: RawPost[] = [
       "Buying a condo in Los Angeles? HOA documents, reserves, balcony reports, soft-story risk, FHA approval, real monthly costs and Valley Village condo prices.",
     date: "Nov 21, 2026",
     read: "15 min read",
-    /* Reuses the first-time-buyer artwork (a couple holding up their keys). */
-    img: "/images/blog/first-time-buyers-moving-in.webp",
+    img: "/images/blog/how-to-buy-a-condo-in-los-angeles.webp",
     imgWidth: 1600,
-    imgHeight: 1000,
+    imgHeight: 960,
     tags: ["Condos", "HOA", "Valley Village", "First-Time Buyers", "California"],
   },
   {
@@ -256,10 +255,9 @@ const POSTS_RAW: RawPost[] = [
       "Real estate negotiation tips for buyers in LA: how much to offer below asking, writing a competitive offer, counteroffers, contingencies and bidding wars.",
     date: "Nov 21, 2026",
     read: "14 min read",
-    /* Reuses the negotiation artwork from the house-price post. */
-    img: "/images/blog/how-to-negotiate-a-house-price-in-los-angeles.webp",
+    img: "/images/blog/real-estate-negotiation-tips-for-buyers.webp",
     imgWidth: 1600,
-    imgHeight: 1000,
+    imgHeight: 960,
     tags: ["Negotiation", "Offers", "Bidding Wars", "Contingencies", "California"],
   },
   {
@@ -280,7 +278,7 @@ const POSTS_RAW: RawPost[] = [
        the site, cropped to 16:10. */
     img: "/images/blog/how-to-negotiate-after-home-inspection-in-california.webp",
     imgWidth: 1600,
-    imgHeight: 1000,
+    imgHeight: 960,
     tags: ["Buying Tips", "Home Inspection", "Negotiation", "Seller Credits", "California"],
   },
   {
