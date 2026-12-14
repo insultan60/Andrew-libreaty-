@@ -151,7 +151,7 @@ export default function RoomAdditionStudioCity() {
       </p>
       <p>
         Rental income is the main reason to build one. My guide to{" "}
-        <Link href="/blog/adu-studio-city-rules-costs-resale-value">ADUs in Studio City</Link> covers size limits,
+        <Link href="/blog/adu-studio-city-rules-costs-and-resale-value">ADUs in Studio City</Link> covers size limits,
         local overlays, rent rules and resale in detail.
       </p>
 

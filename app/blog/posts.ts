@@ -175,7 +175,7 @@ const POSTS_RAW: RawPost[] = [
   },
   {
     category: "Investment",
-    /* slugify() gives /blog/adu-studio-city-rules-costs-resale-value, the URL
+    /* slugify() gives /blog/adu-studio-city-rules-costs-and-resale-value, the URL
        supplied with the article; the full headline is `h1`. */
     title: TITLES.aduStudioCity,
     h1: "ADUs in Studio City: Rules, Costs and Resale Value",

@@ -206,7 +206,7 @@ export default function HowToSellYourHouseInStudioCity() {
             HCD publishes the current rules
           </ExternalLink>
           . My guide to{" "}
-          <Link href="/blog/adu-studio-city-rules-costs-resale-value">ADUs in Studio City</Link> covers the local
+          <Link href="/blog/adu-studio-city-rules-costs-and-resale-value">ADUs in Studio City</Link> covers the local
           rules, costs and resale value.
         </li>
         <li>
