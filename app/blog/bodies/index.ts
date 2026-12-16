@@ -22,6 +22,8 @@ import HowToSellYourHouseInStudioCity, { FAQS as SELL_SC_FAQS } from "./how-to-s
 import AduStudioCityRulesCostsResaleValue, { FAQS as ADU_SC_FAQS } from "./adu-studio-city-rules-costs-resale-value";
 import RoomAdditionStudioCity, { FAQS as ROOM_ADDITION_SC_FAQS } from "./room-addition-studio-city";
 import StudioCityCaZipCode, { FAQS as ZIP_SC_FAQS } from "./studio-city-ca-zip-code";
+import SilverTriangleStudioCity, { FAQS as SILVER_TRIANGLE_FAQS } from "./silver-triangle-studio-city";
+import VenturaBlvdStudioCityNorthVsSouth, { FAQS as VENTURA_NS_FAQS } from "./ventura-blvd-studio-city-north-vs-south";
 
 /**
  * Slug -> article body.
@@ -57,6 +59,8 @@ export const BODIES: Record<string, ComponentType> = {
   [slugify(TITLES.restaurantsStudioCity)]: BestRestaurantsInStudioCity,
   [slugify(TITLES.roomAdditionStudioCity)]: RoomAdditionStudioCity,
   [slugify(TITLES.zipStudioCity)]: StudioCityCaZipCode,
+  [slugify(TITLES.silverTriangle)]: SilverTriangleStudioCity,
+  [slugify(TITLES.venturaNorthSouth)]: VenturaBlvdStudioCityNorthVsSouth,
 };
 
 /**
@@ -90,6 +94,8 @@ export const FAQS_BY_SLUG: Record<string, { q: string; a: string }[]> = {
   [slugify(TITLES.restaurantsStudioCity)]: RESTAURANTS_SC_FAQS,
   [slugify(TITLES.roomAdditionStudioCity)]: ROOM_ADDITION_SC_FAQS,
   [slugify(TITLES.zipStudioCity)]: ZIP_SC_FAQS,
+  [slugify(TITLES.silverTriangle)]: SILVER_TRIANGLE_FAQS,
+  [slugify(TITLES.venturaNorthSouth)]: VENTURA_NS_FAQS,
 };
 
 /**

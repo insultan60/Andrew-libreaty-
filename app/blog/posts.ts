@@ -61,6 +61,8 @@ export const TITLES = {
   restaurantsStudioCity: "Best Restaurants in Studio City",
   roomAdditionStudioCity: "Room Addition Studio City",
   zipStudioCity: "Studio City CA ZIP Code",
+  silverTriangle: "Silver Triangle Studio City",
+  venturaNorthSouth: "Ventura Blvd Studio City North vs South",
 } as const;
 
 export function slugify(s: string): string {
@@ -109,6 +111,38 @@ const FEATURED_RAW: RawPost = {
  * and both came back on their own when the second article landed here.
  */
 const POSTS_RAW: RawPost[] = [
+  {
+    category: "Neighborhoods",
+    title: TITLES.silverTriangle,
+    h1: "Silver Triangle Studio City: A Neighborhood Guide",
+    excerpt:
+      "Where the Silver Triangle sits south of Ventura Boulevard, what homes cost from fixers to new builds, the Carpenter school boundary, and the hillside checks to run before you buy or sell.",
+    metaTitle: "Silver Triangle Studio City: Boundaries, Prices, Schools",
+    metaDescription:
+      "Learn where the Silver Triangle in Studio City sits, what homes cost, which school serves it, and what to check on hillside lots before you buy or sell.",
+    date: "Dec 14, 2026",
+    read: "9 min read",
+    img: "/images/blog/silver-triangle-studio-city.webp",
+    imgWidth: 1600,
+    imgHeight: 960,
+    tags: ["Studio City", "Silver Triangle", "Neighborhoods", "Schools", "Hillside"],
+  },
+  {
+    category: "Neighborhoods",
+    title: TITLES.venturaNorthSouth,
+    h1: "Ventura Blvd Studio City: Living North vs South of the Boulevard",
+    excerpt:
+      "Hills or flats? How living south of Ventura Boulevard compares with the north side and the Boulevard strip itself: terrain, home types, prices, schools and the risks to check on each side.",
+    metaTitle: "Ventura Blvd Studio City: North vs South of the Boulevard",
+    metaDescription:
+      "Compare living north vs south of Ventura Blvd in Studio City: terrain, home types, prices, schools, risks, and which side fits you.",
+    date: "Dec 14, 2026",
+    read: "9 min read",
+    img: "/images/blog/ventura-blvd-studio-city-north-vs-south.webp",
+    imgWidth: 1600,
+    imgHeight: 960,
+    tags: ["Studio City", "Ventura Boulevard", "Neighborhoods", "Hillside", "Home Prices"],
+  },
   {
     category: "Investment",
     title: TITLES.roomAdditionStudioCity,
