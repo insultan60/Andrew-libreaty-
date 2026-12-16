@@ -15,18 +15,15 @@ export const metadata: Metadata = {
    site — an earlier version reused three of the grid's own photos and the
    homepage hero frame, so the page showed the same pictures twice.
 
-   Free stock from Unsplash (Unsplash License: free for commercial use, no
-   attribution required). Source pages, should they need swapping later:
-     hillside-homes-hollywood-sign  unsplash.com/photos/QQ5CpZsqDRY  (Gerson Repreza)
-     palm-lined-street              unsplash.com/photos/7A3pvzBoEeM  (Rihards Sergis)
-     city-below-the-hills           unsplash.com/photos/Rp2LG-_ABqY  (Logan Voss)
-     santa-monica-mountains         unsplash.com/photos/Yw2ny6nM7CI  (Benjamin Ashton)
-   Replace with Andrew's own photography of these areas when it exists. */
+   All four are photos from Andrew's own listings (active and sold), pulled
+   from his IDX feed: 1156 E Howard St (aerial), 4236 Longridge Ave,
+   3170 Larga Ave and 1414 N Avenue 55. File names are kept from the stock
+   photos they replaced. */
 const HERO_GALLERY = [
-  { src: "/images/neighborhoods/hillside-homes-hollywood-sign.jpg", alt: "Hillside homes below the Hollywood Sign" },
-  { src: "/images/neighborhoods/palm-lined-street.jpg", alt: "A palm-lined residential street in Los Angeles" },
-  { src: "/images/neighborhoods/city-below-the-hills.jpg", alt: "Los Angeles spreading out below the green hills" },
-  { src: "/images/neighborhoods/santa-monica-mountains.jpg", alt: "Golden light over the hills of the Santa Monica Mountains" },
+  { src: "/images/neighborhoods/hillside-homes-hollywood-sign.jpg", alt: "Aerial view of a tree-lined street around one of Andrew Liberty's sold homes" },
+  { src: "/images/neighborhoods/palm-lined-street.jpg", alt: "Living room in one of Andrew Liberty's Studio City listings" },
+  { src: "/images/neighborhoods/city-below-the-hills.jpg", alt: "Spanish-style home sold by Andrew Liberty in Los Angeles" },
+  { src: "/images/neighborhoods/santa-monica-mountains.jpg", alt: "Arched window and dining room in an Andrew Liberty listing" },
 ];
 
 type Area = { name: string; img: string; alt: string; href: string; size: "tall" | "short" | "full" };

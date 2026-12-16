@@ -65,9 +65,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/images/hero-la-aerial.jpg",
-        width: 1400,
-        height: 933,
-        alt: "Los Angeles from above",
+        width: 1024,
+        height: 768,
+        alt: "Aerial view of a tree-lined Pasadena street around a home sold by Andrew Liberty",
       },
     ],
   },

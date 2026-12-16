@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     url: PATH,
     locale: "en_US",
-    images: [{ url: HERO, alt: "Tree-lined residential street in Valley Village" }],
+    images: [{ url: HERO, alt: "A Los Angeles home sold by Andrew Liberty" }],
   },
   twitter: { card: "summary_large_image", title: OG_TITLE, description: DESCRIPTION, images: [HERO] },
 };

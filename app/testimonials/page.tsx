@@ -55,7 +55,7 @@ export default function TestimonialsPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/sold-hollywood-hills.jpg"
-                alt="Luxury estate with pool in Hollywood Hills"
+                alt="Living room in a Los Angeles home sold by Andrew Liberty"
                 loading="eager"
               />
             </div>

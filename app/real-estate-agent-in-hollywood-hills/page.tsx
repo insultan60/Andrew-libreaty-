@@ -18,7 +18,7 @@ import "../neighborhood-guide.css";
  * architecture, ZIP table, dated market table and an open grouped FAQ.
  * Laurel Canyon and Mount Olympus live on the Laurel Canyon page.
  *
- * Hero photo: Venti Views on Unsplash (Unsplash License).
+ * Hero photo: 2803 Hermanos Street at dusk, one of Andrew's sold listings.
  */
 
 const PATH = "/real-estate-agent-in-hollywood-hills";
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     url: PATH,
     locale: "en_US",
-    images: [{ url: HERO, alt: "Hillside homes in the Hollywood Hills" }],
+    images: [{ url: HERO, alt: "A Los Angeles home sold by Andrew Liberty" }],
   },
   twitter: { card: "summary_large_image", title: OG_TITLE, description: DESCRIPTION, images: [HERO] },
 };

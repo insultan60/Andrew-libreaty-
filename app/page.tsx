@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
     url: SITE_URL,
-    images: [{ url: "/images/hero-la-aerial.jpg", width: 1400, height: 933 }],
+    images: [{ url: "/images/hero-la-aerial.jpg", width: 1024, height: 768 }],
   },
   twitter: {
     card: "summary_large_image",

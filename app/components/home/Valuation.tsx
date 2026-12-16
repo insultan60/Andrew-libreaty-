@@ -20,7 +20,7 @@ export default function Valuation({
   title = "How Much Is Your Home Worth?",
   sub = "Get an instant property valuation and expert guidance from Andrew Liberty, your Studio City real estate advisor.",
   image = "/images/valuation-interior.jpg",
-  imageAlt = "Sunlit luxury living room interior",
+  imageAlt = "Living room in a Studio City condo listed by Andrew Liberty",
 }: Props = {}) {
   const [status, setStatus] = useState("");
   const [isError, setIsError] = useState(false);

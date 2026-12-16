@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     url: PATH,
     locale: "en_US",
-    images: [{ url: "/images/studio-city.jpg", width: 1200, height: 630, alt: "Studio City, Los Angeles" }],
+    images: [{ url: "/images/studio-city.jpg", width: 1024, height: 697, alt: "Studio City, Los Angeles" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -223,12 +223,11 @@ export default async function StudioCityPage() {
 
       {/* 1. HERO */}
       <section className="sc-hero">
-        {/* Looking north over Universal City and Studio City to the Valley.
-            Photo: Leslie Cross on Unsplash (Unsplash License). */}
+        {/* 3378 Canton Lane, Studio City - one of Andrew's sold listings. */}
         <img
           className="sc-hero-bg"
           src="/images/studio-city-hero.jpg"
-          alt="View from Mulholland over Studio City and the San Fernando Valley"
+          alt="3378 Canton Lane, a Studio City home sold by Andrew Liberty"
           fetchPriority="high"
         />
         <div className="container">
